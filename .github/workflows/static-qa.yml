@@ -1,0 +1,24 @@
+name: Static feedback localization QA
+"on":
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static-localization:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f # v6.3.0
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+      - name: Verify generated pages
+        run: node scripts/build.mjs --check
+      - name: Verify localized static planning examples
+        run: node --test tests/localized.cjs
