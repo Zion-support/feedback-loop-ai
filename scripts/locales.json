@@ -1,0 +1,167 @@
+{
+  "en": {
+    "lang": "en",
+    "language": "English",
+    "title": "Review feedback before assigning priorities",
+    "lead": "Use a fictional post-visit example to plan a feedback review. This static guide does not collect feedback, identify people, run AI analysis, score impact, send messages or create approved change requests.",
+    "questionsTitle": "Plan a human review",
+    "questions": [
+      "Record which source and time period the feedback covers.",
+      "Keep the original records and document verified duplicate links.",
+      "Review the evidence, impact and urgency separately from the number of records.",
+      "Assign a reviewer and record the next review before approving any action."
+    ],
+    "example": "Fictional example: records remaining for review",
+    "intro": "A fictional post-visit queue has 12 raw submissions. A reviewer verifies that 3 are copies of other submissions already in the queue and links each copy to its original record. Keep all 12 raw submissions and the evidence for the duplicate links.",
+    "labels": [
+      "Raw submissions",
+      "Verified copies linked to originals",
+      "Records remaining for review"
+    ],
+    "decision": "12 − 3 = 9 records remain for review. That does not establish 9 distinct people, 9 distinct issues or 9 accepted requests. Additional unverified duplicates may remain. Review the remaining records against the original evidence, impact and urgency; do not infer a priority or approve work from the count alone. Record the responsible reviewer and next update.",
+    "related": "Related resources",
+    "relatedIntro": "Explore these related resources and check each one’s scope and language. Do not assume that this guide connects to those systems.",
+    "discovery": "Open free online Discovery",
+    "legacy": "Original Discovery route (Portuguese)",
+    "plans": "View plans and pricing (English)",
+    "network": "App Network",
+    "back": "Back to the App Network directory",
+    "source": "Source repository",
+    "home": "Home",
+    "switch": "Choose language",
+    "skip": "Skip to the guide",
+    "app": "Feedback Loop AI"
+  },
+  "pt": {
+    "lang": "pt-BR",
+    "language": "Português",
+    "title": "Revise o feedback antes de definir prioridades",
+    "lead": "Use um exemplo fictício após uma visita para planejar a revisão do feedback. Este guia estático não coleta feedback, identifica pessoas, executa análises por IA, pontua impactos, envia mensagens nem cria solicitações de mudança aprovadas.",
+    "questionsTitle": "Planeje uma revisão humana",
+    "questions": [
+      "Registre a fonte e o período a que o feedback se refere.",
+      "Mantenha os registros originais e documente os vínculos de duplicidade verificados.",
+      "Revise as evidências, o impacto e a urgência separadamente da quantidade de registros.",
+      "Defina uma pessoa responsável e registre a próxima revisão antes de aprovar qualquer ação."
+    ],
+    "example": "Exemplo fictício: registros que permanecem para revisão",
+    "intro": "Uma fila fictícia de avaliações após a visita tem 12 registros brutos recebidos. Uma pessoa responsável verifica que 3 são cópias de outros registros já presentes na fila e vincula cada cópia ao registro original. Mantenha os 12 registros brutos e a evidência dos vínculos de duplicidade.",
+    "labels": [
+      "Registros brutos recebidos",
+      "Cópias verificadas vinculadas aos originais",
+      "Registros que permanecem para revisão"
+    ],
+    "decision": "12 − 3 = 9 registros permanecem para revisão. Isso não comprova 9 pessoas distintas, 9 problemas distintos nem 9 solicitações aceitas. Outras duplicidades ainda não verificadas podem permanecer. Revise os registros restantes à luz das evidências originais, do impacto e da urgência; não deduza uma prioridade nem aprove trabalhos apenas pela contagem. Registre a pessoa responsável pela revisão e a próxima atualização.",
+    "related": "Recursos relacionados",
+    "relatedIntro": "Explore os recursos relacionados e confira o escopo e o idioma de cada um. Não presuma que este guia se conecta a esses sistemas.",
+    "discovery": "Abra o Discovery online gratuito",
+    "legacy": "Rota original do Discovery (português)",
+    "plans": "Veja planos e preços (inglês)",
+    "network": "Rede de aplicativos",
+    "back": "Volte ao diretório da rede de aplicativos",
+    "source": "Repositório-fonte",
+    "home": "Início",
+    "switch": "Escolha o idioma",
+    "skip": "Ir para o guia",
+    "app": "Feedback Loop AI"
+  },
+  "es": {
+    "lang": "es",
+    "language": "Español",
+    "title": "Revisa los comentarios antes de asignar prioridades",
+    "lead": "Usa un ejemplo ficticio posterior a una visita para planificar la revisión de comentarios. Esta guía estática no recopila comentarios, identifica personas, ejecuta análisis con IA, puntúa impactos, envía mensajes ni crea solicitudes de cambio aprobadas.",
+    "questionsTitle": "Planifica una revisión humana",
+    "questions": [
+      "Registra la fuente y el periodo que abarcan los comentarios.",
+      "Conserva los registros originales y documenta los vínculos de duplicados verificados.",
+      "Revisa las evidencias, el impacto y la urgencia por separado de la cantidad de registros.",
+      "Asigna una persona responsable y registra la próxima revisión antes de aprobar cualquier acción."
+    ],
+    "example": "Ejemplo ficticio: registros pendientes de revisión",
+    "intro": "Una cola ficticia de comentarios posteriores a una visita tiene 12 registros brutos recibidos. Una persona revisora verifica que 3 son copias de otros registros ya presentes en la cola y vincula cada copia a su registro original. Conserva los 12 registros brutos y las evidencias de los vínculos de duplicados.",
+    "labels": [
+      "Registros brutos recibidos",
+      "Copias verificadas vinculadas a los originales",
+      "Registros pendientes de revisión"
+    ],
+    "decision": "12 − 3 = 9 registros quedan pendientes de revisión. Esto no demuestra que haya 9 personas distintas, 9 problemas distintos ni 9 solicitudes aceptadas. Pueden quedar otros duplicados sin verificar. Revisa los registros restantes según las evidencias originales, el impacto y la urgencia; no deduzcas una prioridad ni apruebes trabajos solo por el recuento. Registra la persona responsable de la revisión y la próxima actualización.",
+    "related": "Recursos relacionados",
+    "relatedIntro": "Explora los recursos relacionados y comprueba su alcance e idioma. No presupongas que esta guía se conecta a dichos sistemas.",
+    "discovery": "Abre el Discovery gratuito en línea",
+    "legacy": "Ruta original de Discovery (portugués)",
+    "plans": "Consulta planes y precios (inglés)",
+    "network": "Red de aplicaciones",
+    "back": "Vuelve al directorio de la red de aplicaciones",
+    "source": "Repositorio de código",
+    "home": "Inicio",
+    "switch": "Elige el idioma",
+    "skip": "Ir a la guía",
+    "app": "Feedback Loop AI"
+  },
+  "fr": {
+    "lang": "fr",
+    "language": "Français",
+    "title": "Examinez les retours avant de définir les priorités",
+    "lead": "Utilisez un exemple fictif après une intervention pour planifier la revue des retours. Ce guide statique ne collecte aucun retour, n’identifie personne, n’effectue aucune analyse par IA, n’attribue aucun score d’impact, n’envoie aucun message et ne crée aucune demande de changement approuvée.",
+    "questionsTitle": "Planifiez une revue humaine",
+    "questions": [
+      "Consignez la source et la période auxquelles se rapportent les retours.",
+      "Conservez les enregistrements d’origine et documentez les liens de doublons vérifiés.",
+      "Examinez les justificatifs, l’impact et l’urgence indépendamment du nombre d’enregistrements.",
+      "Désignez une personne responsable et consignez la prochaine revue avant d’approuver une action."
+    ],
+    "example": "Exemple fictif : enregistrements restant à examiner",
+    "intro": "Une file fictive de retours après une intervention contient 12 enregistrements bruts reçus. Une personne chargée de la revue vérifie que 3 sont des copies d’autres enregistrements déjà présents dans la file et relie chaque copie à son enregistrement d’origine. Conservez les 12 enregistrements bruts et les justificatifs des liens de doublons.",
+    "labels": [
+      "Enregistrements bruts reçus",
+      "Copies vérifiées reliées aux originaux",
+      "Enregistrements restant à examiner"
+    ],
+    "decision": "12 − 3 = 9 enregistrements restent à examiner. Cela ne démontre pas l’existence de 9 personnes distinctes, de 9 problèmes distincts ni de 9 demandes acceptées. D’autres doublons non vérifiés peuvent subsister. Examinez les enregistrements restants au regard des justificatifs d’origine, de l’impact et de l’urgence ; ne déduisez aucune priorité et n’approuvez aucun travail sur le seul décompte. Consignez la personne responsable de la revue et la prochaine mise à jour.",
+    "related": "Ressources associées",
+    "relatedIntro": "Explorez les ressources associées et vérifiez leur périmètre et leur langue. Ne supposez pas que ce guide est connecté à ces systèmes.",
+    "discovery": "Ouvrir Discovery en ligne gratuit",
+    "legacy": "Itinéraire Discovery d’origine (portugais)",
+    "plans": "Voir les offres et tarifs (anglais)",
+    "network": "Réseau d’applications",
+    "back": "Revenir à l’annuaire du réseau d’applications",
+    "source": "Dépôt source",
+    "home": "Accueil",
+    "switch": "Choisissez la langue",
+    "skip": "Aller au guide",
+    "app": "Feedback Loop AI"
+  },
+  "de": {
+    "lang": "de",
+    "language": "Deutsch",
+    "title": "Rückmeldungen prüfen, bevor Sie Prioritäten festlegen",
+    "lead": "Nutzen Sie ein fiktives Beispiel nach einem Einsatz, um die Prüfung von Rückmeldungen zu planen. Dieser statische Leitfaden sammelt keine Rückmeldungen, identifiziert keine Personen, führt keine KI-Analysen durch, bewertet keine Auswirkungen, versendet keine Nachrichten und erstellt keine genehmigten Änderungsanforderungen.",
+    "questionsTitle": "Eine menschliche Prüfung planen",
+    "questions": [
+      "Dokumentieren Sie Quelle und Zeitraum der Rückmeldungen.",
+      "Bewahren Sie die Originaldatensätze auf und dokumentieren Sie verifizierte Duplikatverknüpfungen.",
+      "Prüfen Sie Nachweise, Auswirkungen und Dringlichkeit getrennt von der Anzahl der Datensätze.",
+      "Benennen Sie eine verantwortliche Person und dokumentieren Sie die nächste Prüfung, bevor Sie Maßnahmen freigeben."
+    ],
+    "example": "Fiktives Beispiel: verbleibende Datensätze zur Prüfung",
+    "intro": "Eine fiktive Warteschlange für Rückmeldungen nach einem Einsatz enthält 12 eingegangene Rohdatensätze. Eine prüfende Person bestätigt, dass 3 Kopien anderer bereits enthaltener Datensätze sind, und verknüpft jede Kopie mit ihrem Originaldatensatz. Bewahren Sie alle 12 Rohdatensätze und die Nachweise für die Duplikatverknüpfungen auf.",
+    "labels": [
+      "Eingegangene Rohdatensätze",
+      "Verifizierte, mit Originalen verknüpfte Kopien",
+      "Verbleibende Datensätze zur Prüfung"
+    ],
+    "decision": "12 − 3 = 9 Datensätze bleiben zur Prüfung. Das belegt weder 9 unterschiedliche Personen noch 9 unterschiedliche Probleme oder 9 angenommene Anfragen. Weitere ungeprüfte Duplikate können enthalten sein. Prüfen Sie die verbleibenden Datensätze anhand der ursprünglichen Nachweise, Auswirkungen und Dringlichkeit; leiten Sie aus der Anzahl allein keine Priorität ab und geben Sie keine Arbeiten frei. Dokumentieren Sie die verantwortliche prüfende Person und die nächste Aktualisierung.",
+    "related": "Verwandte Ressourcen",
+    "relatedIntro": "Sehen Sie sich die verwandten Ressourcen an und prüfen Sie deren Umfang und Sprache. Gehen Sie nicht davon aus, dass dieser Leitfaden mit diesen Systemen verbunden ist.",
+    "discovery": "Kostenlose Online-Discovery öffnen",
+    "legacy": "Ursprünglicher Discovery-Pfad (Portugiesisch)",
+    "plans": "Angebote und Preise ansehen (Englisch)",
+    "network": "App-Netzwerk",
+    "back": "Zurück zum Verzeichnis des App-Netzwerks",
+    "source": "Quellrepository",
+    "home": "Startseite",
+    "switch": "Sprache wählen",
+    "skip": "Zum Leitfaden",
+    "app": "Feedback Loop AI"
+  }
+}
